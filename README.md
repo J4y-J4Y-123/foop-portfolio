@@ -6,7 +6,8 @@
 ### **School Year:** 2026-2027
 ---
 ## About Me
-### Hi! I'm Sofia Miel J. Dela Rama. I am a general preparation pathway student in Grade 12- ### Loyola, With high ambitions in pursuing Computer Science or Data Science. I hope that the ### colleges I've applied for offer courses relevant to computer studies alongside websites, ### ### apps, and AI development. I intend to study such in order to harness the potentialities AI ### has to offer while upholding ethical considerations and standards, as I've made relevant ### research study.
+### Hi! I'm Sofia Miel J. Dela Rama. I am a general preparation pathway student in Grade 12- Loyola, With high ambitions in pursuing Computer Science or Data Science. 
+### I hope that the colleges I've applied for offer courses relevant to computer studies alongside websites, apps, and AI development. I intend to study such in order to harness the potentialities AI has to offer while upholding ethical considerations and standards, as I've made relevant research study.
 
 
 ---
@@ -20,11 +21,11 @@
 ---
 ## My Programs
 ## Folder - Hurtado tile	                     | What's inside
-### **01-Java-Basics**               | Topic 1   |	Variables, operators, print format, user input, WW1 and ST1 programs
-### **02-Control-Structures**	     | Topic 2   |	If-else, switch, loops, nested loops, WW2 and PT1
-### **03-Methods-and-Arrays**	     | Topic 3   |	Methods and one-dimensional arrays
-### **04-Classes-and-Objects**	     | Topic 4   |	Classes, objects, constructors, encapsulation
-### **05-Inheritance**	             | Topic 5	 |   Extends, super, overriding
+### **01-Java-Basics**                         | Topic 1   |	Variables, operators, print format, user input, WW1 and ST1 programs
+### **02-Control-Structures**	                 | Topic 2   |	If-else, switch, loops, nested loops, WW2 and PT1
+### **03-Methods-and-Arrays**	                 | Topic 3   |	Methods and one-dimensional arrays
+### **04-Classes-and-Objects**	               | Topic 4   |	Classes, objects, constructors, encapsulation
+### **05-Inheritance**	                       | Topic 5	 |   Extends, super, overriding
 ---
 
 ## **My Journey in Pre-CS**
@@ -43,7 +44,7 @@
 
 ### What was hard, and what helped: Was related to the topic and activity of type casting. I couldnt quite understand its application the 1st time though after practice I was able to understand especially by the time I worked on “Samal Day Trip Budget (Hard)” vpl, it was when all that was learned under topic 1 was culminated for a particular task. 
 
-### My best program here: link to the file
+### My best program here: [Topic 1 - Samal Day Trip Budget](https://github.com/J4y-J4Y-123/foop-portfolio/blob/7aabdf894ca7850d463b418260891c1ac4c74a7e/Topic%201%20-%20Java%20Basics/Samal%20Day%20Trip%20Budget%20(Hard)/DelaRama.java)
 ### Admittedly I struggled with it at the beginning, though after time looking through slides I was able to fulfill the “Samal Day Trip Budget (Hard)” vpl
 
 
@@ -52,7 +53,7 @@
 
 ### What was hard, and what helped: The actual application of each looping statement, as I find it a struggle to work on the activities without a sample work from the lecture notes. It would be a lie if I said I didn't struggle with the activites that required looping statements, take Daily Step Tracker, Turon Sales Tracker, Savings goal, and E-Wallet Program as huge challenge for me. I can't quite grasp the syntaxes fully yet. 
 
-### My best program here: link to the file
+### My best program here: [Topic 2 - Library Fine Checker](https://github.com/J4y-J4Y-123/foop-portfolio/blob/7aabdf894ca7850d463b418260891c1ac4c74a7e/Topic%202%20-%20Control%20Structures/Control%20Structures%20Proper/Library%20Fine%20Checker/DelaRama.java)
 
 
 ## **Topic 3: Methods and Arrays**
@@ -60,7 +61,7 @@
 
 ### What was hard, and what helped: Answering the ST 2 VPL problem 1 - Sari Sari Store Weekly Sales, as each activity and assessment progress so will it's difficulty, I find the for looping syntax still a bit confusing as it is, not to mentioned, I had little clue of the existence of String Arrays.
 
-### My best program here: link to the file
+### My best program here: [Topic 3 - Grade Classificiation](https://github.com/J4y-J4Y-123/foop-portfolio/blob/7aabdf894ca7850d463b418260891c1ac4c74a7e/Topic%203%20-%20Methods%20%26%20Arrays/Grade%20Classificiation/DelaRama.java)
 
 
 ## **Topic 4: Classes and Objects**
@@ -68,7 +69,7 @@
 
 ### What was hard, and what helped: The only activity under Topic 4, was School Coop Item, now I find the instructions for this activity clear, however, I find the instruction " Setter: setPrice(double price). Only change the price if the new price is more than 0." qiute the mind scratcher as I couldnt fully grasp the application of an if-else statement in Setter. 
 
-### My best program here: link to the file
+### My best program here: [Topic 4 - School Coop Item](https://github.com/J4y-J4Y-123/foop-portfolio/tree/7aabdf894ca7850d463b418260891c1ac4c74a7e/Topic%204%20-%20Classes%20%26%20Objects)
 
 
 ## **Topic 5: Inheritance**
@@ -76,7 +77,7 @@
 
 ### What was hard, and what helped: Similarly to Topic 4, there was only one activity entitled School Coop Item (Inheritance), it wasnt as hard as the VPL from Topic 4, however I still struggle grasping instructions that requires the usage of if-else conditional statements. 
 
-### My best program here: link to the file
+### My best program here: [Topic 4 - School Coop Item (Inheritance)](https://github.com/J4y-J4Y-123/foop-portfolio/tree/7aabdf894ca7850d463b418260891c1ac4c74a7e/Topic%205%20-%20Inheritance)
 
 
 
